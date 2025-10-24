@@ -1,0 +1,7 @@
+com/example/CollaborativeEditorApplication.class
+com/example/model/Session.class
+com/example/controller/EditorController.class
+com/example/model/Document.class
+com/example/service/CollaborationService.class
+com/example/controller/SocketController.class
+com/example/config/WebSocketConfig.class
