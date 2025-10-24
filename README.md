@@ -1,4 +1,3 @@
-```markdown
 # Collaborative Text Editor
 
 A simple, real-time collaborative text editor built using Java, Spring Boot, WebSocket, and Thymeleaf. This application allows multiple users to edit a document simultaneously, with real-time updates reflected across all connected instances.
